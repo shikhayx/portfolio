@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Award, Globe, Medal, Sparkles, Trophy } from 'lucide-react';
+import { ArrowLeft, Award, ExternalLink, Globe, Medal, Sparkles, Trophy } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SectionHeading from '../components/SectionHeading';
 import TiltCard from '../components/TiltCard';
@@ -94,11 +94,24 @@ export default function AchievementsPage() {
                         </p>
                       </div>
 
-                      <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-slate-400">
+                      <div className="mt-8 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-slate-400">
                         <span className="text-cyan-300/90">{item.organization}</span>
-                        <span className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-200">
-                          {item.year}
-                        </span>
+                        <div className="flex items-center gap-2">
+                          {item.articleUrl && (
+                            <a
+                              href={item.articleUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 hover:bg-cyan-500/20 transition-colors"
+                            >
+                              <ExternalLink className="w-3.5 h-3.5" />
+                              Read Article
+                            </a>
+                          )}
+                          <span className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-200">
+                            {item.year}
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </article>

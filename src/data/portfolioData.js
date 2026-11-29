@@ -147,6 +147,8 @@ export const achievementsList = [
       'Selected among 8 students to represent Mumbai at the 4th International Olympiad of Metropolises held in Moscow, Russia in 2019.',
     icon: 'Medal',
     accent: 'from-cyan-400/25 via-blue-500/15 to-purple-600/20',
+    articleUrl:
+      'https://www.theindianwire.com/education/8-bmc-school-students-represents-mumbai-international-olympiad-metropolises-russia-162571/',
   },
 ];
 
